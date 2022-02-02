@@ -58,3 +58,16 @@ and it also launch the ball in different angles and different pitches and the ma
 ----
 
 | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/suprrrrrrrrrrit.jpg|]] |
+
+
+
+----
+
+
+* **1.4)Mechanism**
+
+
+----
+
+| SI.no | Mechanism | Description |
+| 01. | Rolling Mechanism | It is used in Rotate in opposite directions | 
